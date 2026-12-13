@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#0E7C61"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F7F5"
+textColor = "#0B1F1A"
+borderColor = "#DCEAE4"
+showWidgetBorder = true
+baseRadius = "14px"
+buttonRadius = "full"
+linkColor = "#0E7C61"
+font = "DM Sans:https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap, sans-serif"
+headingFontWeights = [800, 800, 700, 700, 600, 600]
+metricValueFontWeight = 800
+dataframeHeaderBackgroundColor = "#F2F7F5"
+greenColor = "#0E7C61"
+redColor = "#E5533F"
+orangeColor = "#E08A00"
+chartCategoricalColors = ["#0E7C61", "#FF6B57", "#38BDF8", "#F5A524", "#7C3AED", "#64748B"]
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
