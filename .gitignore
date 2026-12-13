@@ -1,0 +1,6 @@
+.env
+.streamlit/secrets.toml
+slotsure.db
+__pycache__/
+*.pyc
+.venv/
